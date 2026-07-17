@@ -26,6 +26,9 @@ if st.button("Check Eligibility"):
     if prediction == 0:
         st.success("Result:SAFE")
         st.write(f"The model suggests a high risk of default.(Risk probability:{probability:.2%})")
+    else:
+        st.error("Result: RISKY")
+        st.write(f"The model suggests a high risk of default. (Risk Probability:{probability:.2%})")
 
 with st.expander("How does this work?"):
     st.write("This uses a **Logistic Regression** model .Unlike linear regression which predicts a price, this uses a sigmoid function to calculate the probability of a 'Yes/No' outcome.")
